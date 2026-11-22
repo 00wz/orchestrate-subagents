@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-22T17:29:55.396049+00:00",
+  "status": "PASS",
+  "scope": "Exact application, editorial review and history preservation; not empirical effectiveness.",
+  "adopted": [
+    "H-001",
+    "H-003"
+  ],
+  "accepted_independent_confirmations_each": 3,
+  "empirical_benefit": "not verified",
+  "new_sources_added": 0,
+  "new_evidence_entries_added": 0,
+  "hypotheses_total": 13,
+  "sources_total": 3,
+  "evidence_entries_total": 26,
+  "editorial_scenarios_reviewed": 6,
+  "checked_local_links": 7,
+  "active_profile_path": "C:\\Users\\Pavel\\.dsh\\skills\\orchestrate-subagents\\SKILL.md",
+  "resolved_skill_path": "D:\\Others\\orchestrate-subagents\\orchestrate-subagents\\SKILL.md",
+  "active_equals_reviewed_draft": true,
+  "below_threshold_cards_unchanged": true,
+  "historical_sources_evidence_counters_unchanged": true,
+  "procedure_documents_unchanged": true,
+  "sha256": {
+    "skill_before": "573431ad27a1341827573c35b5171f127f7cee452c1de5b592d2341b537c8bda",
+    "skill_after": "81b9144d9c8510193bbd11bccb8f766217e34899926325df0640b4296d2e438f",
+    "registry_before": "b0ddf2728d8352a5b027707d310ad0ba8180726a9b84f4bcb275477324e9d95c",
+    "registry_after": "f0a3db429beacbc48a441fdb24a3855c596e9353dc2e390d90c60ded7e66649d",
+    "review": "d45802f2e40f55665fcef9e48f3d1377b018c1e82667aa767df1be6396499b33",
+    "decision": "37f0fa7bbc44be632a8dcb0980497e74de611dbf0e323aaa7b82fb5eca38c839"
+  }
+}
