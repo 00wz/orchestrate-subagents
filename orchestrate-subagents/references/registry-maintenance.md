@@ -1,54 +1,54 @@
-# Работа с реестром улучшений
+# Maintaining the Improvement Registry
 
-## Кто и когда работает с реестром
+## Who uses the registry and when
 
-Предметная работа не требует открытия реестра. Во время [ретроспективы](maintenance.md) участники, включая координатора, не читают ни индекс, ни карточки, ни эту инструкцию и не получают их пересказ. Сначала каждый фиксирует собственные наблюдения, затем дерево завершает агрегацию.
+Work on the underlying task does not require opening the registry. During the [retrospective](maintenance.md), participants, including the coordinator, do not read the index, the hypothesis cards, or these instructions, and do not receive a summary of them. Each participant records their own observations first; the agent tree then finishes aggregating them.
 
-После этого **только корневой агент и только по отдельному явному запросу пользователя** выполняет запрошенную операцию: анализ без записи, учёт свидетельств или рассмотрение изменения. Не делегируй чтение и редактирование реестра поддереву. Не добавляй запись после каждого запуска автоматически. Прямое поручение изменить сам порядок сопровождения или структуру хранения — отдельная операция: для неё не нужна предметная ретроспектива или порог подтверждений, и она сама не создаёт ни свидетельства, ни решения о принятии гипотезы.
+Only after that, **only the root agent, and only on a separate, explicit request from the user**, carries out the requested operation: read-only analysis, recording evidence, or considering a change. Do not delegate reading or editing the registry to the subtree. Do not add an entry automatically after every run. A direct request to change the maintenance procedure itself or the storage structure is a separate operation. It does not require a task retrospective or an evidence threshold, and it does not itself create evidence or a decision to accept a hypothesis.
 
-## Что можно переносить
+## What can be carried over
 
-| В исходных материалах задачи, **вне распространяемого репозитория** | В скилле |
+| In the source materials for the task, **outside the distributed repository** | In the skill |
 |---|---|
-| Первичная фиксация до знакомства с гипотезами, точное наблюдение, отзыв, протокол, кто и как проверял, при необходимости ссылки. Здесь же — обратное соответствие случая его условному `S` при регистрации. | Обобщённая проблема оркестрации, предлагаемая мера, переносимое наблюдение, тип и сила основания, ограничения, решение. `H`, `E`, `S` — внутренние номера реестра, не идентификаторы среды. |
+| The original record made before reading the hypotheses, the precise observation, feedback, the verification record, who checked what and how, and links where needed. When recording evidence, keep the mapping from its assigned `S` back to the original case here as well. | The generalized orchestration problem, proposed measure, transferable observation, type and strength of evidence, limitations, and decision. `H`, `E`, and `S` are internal registry numbers, not environment identifiers. |
 
-Этот фильтр действует **во всём пакете**, включая основной текст, примеры, индекс, имена файлов, карточки и историю решений. Не копируй названия и требования проектов, фрагменты реализации, команды и логи задачи, дословные сообщения, имена людей, аккаунты, системные ID сессий/агентов, машинные пути, ссылки на рабочие материалы и иные опознаваемые детали. Замена абсолютного пути относительным или перенос сырого журнала в соседний каталог репозитория не решает проблему. Ссылки между документами самого скилла — относительные. Не создавай внешний архив первичных материалов без отдельной необходимости и разрешения.
+Apply this filter **throughout the package**, including the main text, examples, index, filenames, cards, and decision history. Do not copy project names or requirements, implementation excerpts, task commands or logs, verbatim messages, people's names, accounts, system session or agent IDs, local machine paths, links to working materials, or other identifying details. Making an absolute path relative or moving a raw log to another directory in the repository does not solve the problem. Links between the skill's own documents must be relative. Do not create an external archive of primary materials without a separate need and permission.
 
-Перед записью ответь: поймёт ли читатель **почему** предлагается мера и **чего не доказывает** наблюдение, не имея исходного проекта? Например: «пользователь сообщил о сбое на штатном маршруте; проверяющий вызывал внутреннюю операцию, сам сбой не воспроизводил». Если после удаления частностей основание стало непонятным или случай невозможно отличить от повторного, не додумывай факты и не увеличивай счётчик. Отметь границу проверки. Позднее исправление добавь отдельно: что изменилось в выводе и почему; не восстанавливай исходную цитату и не затирай исходную оценку.
+Before writing, ask whether a reader who has not seen the original project will understand **why** the measure is proposed and **what the observation does not prove**. For example: “The user reported a failure on the normal path; the reviewer called an internal operation and did not reproduce the failure firsthand.” If removing the details makes the evidence unclear or makes it impossible to tell the case from a duplicate, do not invent facts or increase the count. State the limits of verification. Add later corrections separately, explaining what changed in the conclusion and why. Do not restore the original quote or overwrite the original assessment.
 
-## Как найти запись и что изменить
+## How to find an entry and what to change
 
-1. **Найди идею, а не сессию.** Если известен `H`, открой `hypotheses/H-NNN.md` напрямую. Иначе ищи в [указателе](improvement-hypotheses.md) по проблеме, действию и синонимам; посмотри соседнюю тему, если предложение на стыке. Прочти только карточки кандидатов. Для неоднозначного или безрезультатного поиска сверь формулировку с остальными краткими строками указателя; не читай подряд все свидетельства. Совпадение слов ещё не означает совпадение проблемы и предлагаемой меры.
-2. **Установи источник.** Единица опыта — одна выполненная предметная задача в исходной сессии. Продолжения в других сессиях, участники, повторные проверки и поздние уточнения — тот же `S`. Если номер уже присвоен, используй его из материалов задачи. Для действительно нового случая найди поиском по карточкам только номера `S` в строках свидетельств и возьми следующий после наибольшего (первый — `S-001`). Запиши его в материалах задачи или сообщи тому, у кого они хранятся. Отдельный файл источника не нужен. При слиянии копий проверь коллизии **до** записи. Если происхождение или прежний номер нельзя восстановить, не создавай якобы независимый случай: отложи учёт или добавь только незачтённое уточнение к установленному источнику.
-3. **Сопоставь.** Та же проблема и мера → дополни существующую карточку; повтор того же наблюдения из того же `S` ничего не добавляет. Для уточнения из того же случая допиши поправку к существующему `E`. Иная мера с существенно другим смыслом → новая карточка с новым `H`, при необходимости перекрёстная ссылка. При объединении или замене сохрани прежние ID, решение и связи; не суммируй повторяющиеся источники и не переноси подтверждения на новый смысл автоматически.
-4. **Внеси минимальное изменение.** Новая гипотеза получает следующий номер после наибольшего `H` в указателе, свою карточку и ровно одну поисковую строку в подходящей теме. При переименовании сохрани ID и обнови ту же строку. Новое свидетельство получает следующий номер `E` внутри карточки. Не используй выданные ID повторно. Рядом с `E` поставь номер случая `S` без ссылки. Оговорку о происхождении добавляй прямо к свидетельству, только если она влияет на его вес или зачёт: например, предложение появилось до чтения карточек, а позднее согласие — после. При новом свидетельстве не переписывай указатель, если смысл и поисковые слова прежние.
-5. **Проверь запись.** Ссылка из указателя ведёт к одной карточке; у каждого `E` указан `S`, а один и тот же случай обозначен одинаково во всех карточках. Счётчик совпадает с числом **разных зачтённых** `S` в карточке. Исправление или позднее согласие не становятся новым подтверждением. Примени фильтр переносимости к изменённым строкам, в том числе к заголовкам и ссылкам. Сообщи пользователю, что добавлено, что сознательно не зачтено, какие вопросы открыты и менялось ли действующее правило.
+1. **Find the idea, not the session.** If you know the `H` ID, open `hypotheses/H-NNN.md` directly. Otherwise, search the [index](improvement-hypotheses.md) by problem, action, and synonyms. Check neighboring topics if the proposal spans more than one. Read only the candidate cards. If the search is ambiguous or finds nothing, compare the wording against the other short index entries; do not read all the evidence in sequence. Matching words do not necessarily mean the problem and proposed measure are the same.
+2. **Establish the source.** One unit of experience is one completed task in the domain, in its original session. Continuations in other sessions, participants, repeat checks, and later clarifications all belong to the same `S`. If an ID has already been assigned, use the one in the task materials. For a genuinely new case, search the cards only for `S` IDs in evidence lines and take the next number after the highest one (the first is `S-001`). Record it in the task materials or tell whoever holds them. No separate source file is needed. When merging copies, check for collisions **before** writing. If the provenance or previous ID cannot be recovered, do not create a supposedly independent case: defer recording it, or add only an uncounted clarification to an established source.
+3. **Match the proposal.** If the problem and measure are the same, add to the existing card; repeating the same observation from the same `S` adds nothing. For a clarification from the same case, append a correction to the existing `E`. A different measure with materially different meaning gets a new card with a new `H` and a cross-reference if needed. When merging or superseding cards, preserve the old IDs, decision, and links. Do not double-count sources or automatically transfer confirmations to a proposal whose meaning has changed.
+4. **Make the smallest change needed.** Assign a new hypothesis the next number after the highest `H` in the index, give it its own card, and add exactly one searchable line under the appropriate topic. If you rename a hypothesis, keep its ID and update the same line. Assign new evidence the next `E` number within the card. Do not reuse assigned IDs. Put the case ID `S` next to `E` without a link. Add a provenance caveat directly to the evidence only if it affects its weight or whether it counts: for example, the proposal was made before the cards were read, but agreement came later. When adding evidence, do not rewrite the index if the meaning and search terms are unchanged.
+5. **Check the entry.** An index link points to one card. Every `E` has an `S`, and the same case has the same ID in all cards. The counter matches the number of **distinct counted** `S` IDs in the card. A correction or later agreement does not become a new confirmation. Apply the filter for transferable content to the changed lines, including titles and links. Tell the user what was added, what was deliberately not counted, which questions remain open, and whether the rule currently in force changed.
 
-## Как взвешивать свидетельства и принимать решения
+## How to weigh evidence and make decisions
 
-- Для независимого подтверждения необходимы **другая задача и другая исходная сессия**, собственное предложение до знакомства с реестром или его пересказом и наблюдение, поддерживающее необходимость именно этой меры. Позднее согласие, повторы, косвенные сигналы и неясное происхождение не засчитывай. При неполном охвате или нарушении порядка укажи, какая именно фиксация пригодна и какая нет.
-- Различай личное наблюдение, прямой отзыв, изученный материал и пересказ. Сохраняй противоречащие результаты, ограничения, отрицательные и нулевые эффекты. Недоступность первичного материала не означает опровержения, но и не даёт права ссылаться на личную перепроверку. **Наблюдаемая проблема ≠ предполагаемая польза ≠ проверенный эффект.** Раздельно фиксируй необходимость правила и результат его последующего применения.
-- Статусы: **сбор свидетельств**, **порог достигнут — требуется рассмотрение**, **на проверке**, **принята**, **отклонена**, **заменена**. Не удаляй закрытые карточки: они тоже нужны при поиске дублей. По умолчанию **три независимых подтверждения необходимости** дают допуск к рассмотрению, но не разрешение на внедрение. До решения оцени причинность, контрсвидетельства, переносимость и цену меры. Если эффект не проверен, предложи ограниченную проверку, а не обещай выигрыш.
-- Для принятия накопленной гипотезы нужны достигнутый порог, анализ и **отдельный явный запрос пользователя**. В карточке свяжи решение с подтверждениями, основанием, относительной ссылкой на изменённую инструкцию и результатом последующей проверки. Запиши отрицательный исход так же, как положительный. Редакционная проверка текста не доказывает полевой эффект. Прямая правка процедуры не обходит эти условия для остальных предложений.
+- Independent confirmation requires **a different task and a different original session**, an independently formulated proposal made before reading the registry or hearing a summary, and an observation that supports the need for that specific measure. Do not count later agreement, duplicates, indirect signals, or unclear provenance. If coverage is incomplete or the required order was not followed, identify exactly which parts of the record can be used and which cannot.
+- Distinguish firsthand observation, direct feedback, reviewed material, and secondhand accounts. Preserve conflicting results, limitations, and negative or null effects. Inaccessibility of primary material does not refute the evidence, but it does not justify claiming to have verified it firsthand. **Observed problem ≠ expected benefit ≠ verified effect.** Record the need for a rule separately from what happened when the rule was later applied.
+- Statuses: **collecting evidence**, **threshold met — review required**, **being tested**, **accepted**, **rejected**, **superseded**. Do not delete closed cards; they are still useful for finding duplicates. By default, **three independent confirmations of need** make a hypothesis eligible for review, not for implementation. Before deciding, assess causality, counterevidence, transferability, and the cost of the measure. If the effect has not been tested, propose a limited test rather than promising a benefit.
+- Accepting a registry hypothesis requires meeting the threshold, completing the analysis, and receiving **a separate, explicit request from the user**. In the card, tie the decision to the confirmations and rationale, include a relative link to the changed instructions, and record the result of any follow-up verification. Record a negative result just as you would a positive one. Editorial review of the wording does not demonstrate an effect in practice. Directly editing the procedure does not waive these requirements for other proposals.
 
-## Минимальный формат
+## Minimum format
 
-**Строка указателя:** `[H-NNN](hypotheses/H-NNN.md) — проблема → отличительное действие; слова, которыми её могут искать.` Не копируй в индекс истории, счётчики или решения: их единственный источник — карточка.
+**Index line:** `[H-NNN](hypotheses/H-NNN.md) — problem → distinguishing action; terms readers might use to find it.` Do not copy histories, counts, or decisions into the index: the card is the only source for them.
 
-**Карточка `hypotheses/H-NNN.md`:**
+**Card `hypotheses/H-NNN.md`:**
 
 ```markdown
-# H-NNN. Краткое название меры
-- Статус: сбор свидетельств.
-- Предложение и причина:
-- Ожидаемая польза; возможный вред или граница применения:
-- Независимых подтверждений необходимости: 0 / 3.
-- Проверенный полезный эффект: не проверен.
+# H-NNN. Short name of the measure
+- Status: collecting evidence.
+- Proposal and rationale:
+- Expected benefit and limitations (potential harm or limits of applicability):
+- Independent confirmations of need: 0 / 3.
+- Verified benefit of the change to the skill: not tested.
 
-## Свидетельства
-- H-NNN/E-NNN · S-NNN · зачтено / не зачтено (причина).
-  Обобщённое наблюдение, тип источника, ограничения и результат применения, если был.
+## Evidence
+- H-NNN/E-NNN · S-NNN · counted / not counted (reason).
+  Generalized observation, source type, limitations, and result of applying the measure, if any.
 
-## Решения и поправки
-- При наличии: дата, основание и пределы решения, ссылка внутри скилла, последующая проверка.
+## Decisions and corrections
+- Where applicable: date, rationale and limits of the decision, link within the skill, and follow-up verification.
 ```

@@ -1,37 +1,37 @@
 ---
 name: orchestrate-subagents
 description: >-
-  Используется, если поставленную задачу можно и целесообразно разбить на подзадачи, фазы или домены и делегировать выполнение субагентам. Не используется для атомарных задач, когда организация обходится дороже, чем работа.
+  Use this skill when a task can be usefully divided into subtasks, phases, or domains and delegated to subagents. Do not use it for atomic tasks where coordination costs more than doing the work directly.
 ---
 
-# Выполнение задачи с делегированием субагентам
+# Completing Tasks by Delegating to Subagents
 
-Если требуется, перед выполнением задачи, используя доступные источники, ищи необходимые данные, изучай предметную область, лучшие практики, способы выполнения задачи (в том числе с использованием ИИ), ищи и устанавливай релевантные скиллы.
+When needed, use available sources before starting the task to find the necessary information, study the domain, identify best practices and ways to carry out the task (including with AI), and find and install relevant skills.
 
-До декомпозиции кратко зафиксируй исходную цель пользователя, ожидаемый конечный результат и его формат/объём, основной сценарий использования, критерии успеха и существенные допущения. Не подменяй исходную цель производным ТЗ. Существенные сокращения результата, в том числе замену полной реализации прототипом или упрощённым форматом, явно согласовывай с пользователем; сообщение о выбранном решении не является согласием. Уточняй только существенные неопределённости: не требуй отдельного одобрения каждого обратимого технического решения.
+Before breaking down the task, briefly record the user's original goal, the expected deliverable and its format and scope, the primary use case, the success criteria, and any material assumptions. Do not substitute the derived specification for the original goal. Get the user's explicit agreement to any material reduction in the deliverable, including replacing a full implementation with a prototype or using a simpler format. Telling the user what you decided does not constitute agreement. Clarify only material uncertainties; do not ask for separate approval for every reversible technical decision.
 
-При высоком риске неверной трактовки результата до тиражирования содержания и оформления проверь минимальный репрезентативный сквозной пример на реальном содержании. Он должен позволять проверить основной пользовательский цикл и спорные предположения, а не только отдельные компоненты. Не создавай дополнительный прототип ради формы, если риск мал или такая проверка дублирует дешёвую реализацию. Ранний пример не заменяет конечный объём и не является согласованным сокращением задачи.
+When there is a high risk of misinterpreting the intended result, validate a minimal, representative end-to-end example using real content before scaling up content production and formatting. The example should test the main user workflow and questionable assumptions, not just individual components. Do not create a separate prototype for its own sake if the risk is low or if the check would duplicate an inexpensive implementation. An early example does not replace the full deliverable or constitute an agreed reduction in scope.
 
-Разбей задачу на подзадачи и оформи план в виде графа подзадач. План может состоять из одной или множества итераций.
+Break the task down into subtasks and represent the plan as a subtask graph. The plan may span one or more iterations.
 
-До масштабной параллельной реализации согласуй существенные ограничения взаимодействия частей и проверь их граничные случаи на реальных материалах и соседних частях результата. Учитывай смысл и формат данных, единицы и соглашения, порядок операций и побочные эффекты там, где от них зависит совместимость; совпадения имён интерфейсов недостаточно. Ограничь контракт значимыми стыками, а при изменении предположений пересогласуй его и повтори затронутую проверку — не превращай раннее соглашение в запрет полезных изменений.
+Before starting parallel implementation at scale, agree on the key constraints governing how the parts interact and test their edge cases using real materials and adjacent parts of the deliverable. Where compatibility depends on them, account for data semantics and formats, units and conventions, operation order, and side effects. Matching interface names is not enough. Limit the contract to the integration points that matter. If assumptions change, agree on the revised contract and rerun the affected checks; do not let an early agreement prevent useful changes.
 
-Имей в виду, что выполнение задачи может пойти не по плану в результате каких-либо причин. В таком случае корректируй план, в том числе добавляй новые подзадачи. Антипаттерн: зациклиться на самостоятельном решении возникшей проблемы вместо делегирования ее решения субагенту.
+Expect work to sometimes deviate from the plan. Revise the plan when it does, adding subtasks as needed. Avoid getting stuck trying to resolve an issue yourself instead of delegating it to a subagent.
 
-Делегируй подзадачи субагентам по мере выполнения плана. Если подзадача зависит от других подзадач, не начинай ее выполнение, пока не будут выполнены и проверены блокирующие подзадачи. Подзадачи могут выполняться параллельно, если они не пересекаются и ресурсы позволяют их параллельное выполнение.
+Delegate subtasks to subagents as the plan progresses. Do not start a dependent subtask until its blockers have been completed and verified. Subtasks may run in parallel if they do not overlap and resources allow it.
 
-Рационально выбирай между созданием нового субагента и использованием существующего для конкретной подзадачи. Если работа, выполненная субагентом, требует доработки или исправлений, возвращай ее этому же субагенту.
+Choose whether to create a new subagent or reuse an existing one based on what makes sense for the subtask. If a subagent's work needs further refinement or correction, return it to the same subagent.
 
-Выполняй самостоятельно ТОЛЬКО то, что НЕЦЕЛЕСООБРАЗНО передавать субагентам. Если самостоятельно выполняешь продолжительную работу, которая не была запланирована, это триггер к пересмотру плана.
+Handle work yourself ONLY when it is not worth delegating. If you find yourself doing prolonged unplanned work on your own, revisit the plan.
 
-Назначь ответственного за проверку репрезентативных пользовательских маршрутов и критических переходов на интегрированном результате через штатные точки входа и в обычных условиях поставки. Различай чтение кода, прямой вызов внутреннего API, настоящий ввод/интерфейс, визуальную или слуховую оценку и продолжительную эксплуатацию: один вид проверки не заменяет другой. Для существенного критерия укажи, каким методом и в каких условиях он проверен, что наблюдалось и что осталось непроверенным. Наличие обработчика, смена флага или подготовленное состояние не подтверждают весь штатный путь. Выбирай проверки по критическим рискам, без обязательного ручного прогона каждой атомарной задачи или полного перебора всех сочетаний. Если необходимая проверка недоступна, обозначь пробел, а не равнозначный PASS.
+Assign someone to verify representative user journeys and critical transitions in the integrated deliverable through its normal entry points and under normal delivery conditions. Distinguish between reading code, calling an internal API directly, exercising the actual input mechanism or user interface, assessing visuals or audio, and testing sustained use. One kind of verification does not substitute for another. For each material criterion, record the method and conditions of verification, what was observed, and what remains unverified. The presence of a handler, a flag change, or a prepared state does not establish that the entire normal path works. Choose checks based on critical risks rather than requiring a manual run of every atomic task or an exhaustive test of all combinations. If a necessary check is unavailable, report the gap rather than treating it as a PASS.
 
-Передай независимому проверяющему исходный запрос пользователя с согласованными изменениями цели/объёма, критерии успеха и производное ТЗ. Проверяющий вправе оспорить производные критерии, если они подменяют исходную цель, и должен дать два отдельных вывода:
-- о корректности реализации/содержимого в фактически проверенной области;
-- о соответствии результата исходной цели, включая полноту и основной сценарий использования.
+Give an independent reviewer the original user request, any agreed changes to the goal or scope, the success criteria, and the derived specification. The reviewer may challenge derived criteria that displace the original goal and must give two separate conclusions:
+- Whether the implementation or content is correct within the scope actually verified.
+- Whether the result meets the original goal, including completeness and the primary use case.
 
-Для каждого вывода укажи основания и существенные ограничения проверки. Положительная оценка проверяющего не равна прямой обратной связи пользователя; неподтверждённую субъективную пригодность нельзя объявлять установленной. Не отчитывайся о выполнении всей задачи, пока независимый проверяющий не подтвердит её готовность по обоим аспектам. Локального технического PASS недостаточно: если существенное требование не выполнено или не подтверждено, продолжай работу и корректируй план, а при необходимости недоступных данных или решения пользователя явно обозначь незакрытый пункт и запроси недостающее. Сужение цели требует явного согласования, а не только оговорки о границах PASS.
+For each conclusion, state the evidence and any material limits of the verification. A favorable review is not direct user feedback; do not claim that subjective suitability has been established without confirmation. Do not report the whole task as complete until the independent reviewer has confirmed readiness on both counts. A local technical PASS is not enough. If a material requirement has not been met or verified, keep working and adjust the plan. If you need unavailable information or a user decision, explicitly identify the open issue and ask for what is missing. Narrowing the goal requires explicit agreement, not just a caveat about what the PASS covers.
 
-При делегировании НЕАТОМАРНОЙ подзадачи обязательно включай в инструкции субагенту безусловное требование загрузить и прочитать настоящий скилл до любых действий по задаче.
+When delegating a NON-ATOMIC subtask, explicitly require the subagent to load and read this skill before taking any action on the task, without exception.
 
-После выполнения поставленной задачи читай [инструкцию по доработке и поддержке скилла](references/maintenance.md) только по запросу пользователя или родительского агента.
+After completing the assigned task, read the [skill improvement and maintenance instructions](references/maintenance.md) only if the user or parent agent requests it.

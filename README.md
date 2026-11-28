@@ -1,31 +1,31 @@
 # orchestrate-subagents
 
-Скилл для выполнения задач через план в виде графа подзадач и делегирование субагентам. Подходит, когда задачу можно и целесообразно разделить на подзадачи, фазы или домены. Не применяется к атомарным задачам, когда организация обходится дороже, чем работа.
+A skill for completing tasks by planning them as a subtask graph and delegating work to subagents. Use it when a task can be usefully divided into subtasks, phases, or domains. Do not use it for atomic tasks where coordination costs more than doing the work directly.
 
-Скилл предусматривает учет зависимостей, корректировку плана, возврат доработок тому же субагенту и подтверждение готовности независимым проверяющим. Полные инструкции находятся в [SKILL.md](orchestrate-subagents/SKILL.md).
+The skill covers managing dependencies, revising the plan, sending work back to the same subagent for revision, and having an independent reviewer confirm readiness. See [SKILL.md](orchestrate-subagents/SKILL.md) for the full instructions.
 
-## Установка
+## Installation
 
-Для использования нужна агентная система с поддержкой скиллов и субагентов.
+You need an agent system that supports skills and subagents.
 
-Склонируйте репозиторий:
+Clone the repository:
 
 ```sh
 git clone https://github.com/00wz/orchestrate-subagents.git
 ```
 
-Подключите вложенную папку `orchestrate-subagents/`, содержащую `SKILL.md` и `references/`, как скилл по инструкции вашей агентной системы.
+Follow your agent system's instructions to add the nested `orchestrate-subagents/` folder, which contains `SKILL.md` and `references/`, as a skill.
 
-## Использование
+## Usage
 
-После подключения скилла передайте агенту задачу, например:
+Once the skill is installed, give the agent a task. For example:
 
 ```text
-Используй скилл orchestrate-subagents.
-Выполни задачу: <описание задачи>.
+Use the orchestrate-subagents skill.
+Complete this task: <task description>.
 ```
 
-## Структура
+## Structure
 
 ```text
 .
@@ -42,21 +42,21 @@ git clone https://github.com/00wz/orchestrate-subagents.git
         └── hypotheses/H-NNN.md
 ```
 
-## Доработка скилла
+## Improving the Skill
 
-[Инструкция по доработке и поддержке](orchestrate-subagents/references/maintenance.md) читается только по запросу пользователя или родительского агента после выполнения поставленной задачи. Она описывает ретроспективу, а не автоматическое ведение реестра.
+Read the [improvement and maintenance instructions](orchestrate-subagents/references/maintenance.md) only if the user or parent agent requests it after the assigned task is complete. They describe a retrospective, not automatic registry maintenance.
 
-Порядок ретроспективы: **собственный опыт → собственная фиксация → применение той же инструкции участвовавшими дочерними агентами → фильтрация и агрегация снизу вверх → итог родителю или пользователю**. Участники не открывают реестр или инструкцию работы с ним и не получают пересказ накопленных гипотез во время этой ретроспективы.
+The retrospective follows this order: **reflect on your own experience → record your own assessment → have participating child subagents apply the same instructions → filter and aggregate findings from the bottom up → report the result to the parent agent or user**. During the retrospective, participants must not open the registry or its instructions, or receive a summary of the accumulated hypotheses.
 
-Для регистрации результатов [инструкцию работы с реестром](orchestrate-subagents/references/registry-maintenance.md) читает **только корневой агент по отдельному явному запросу пользователя после завершения ретроспективы и агрегации всего дерева**. Только затем он открывает реестр и выполняет запрошенную операцию; поддереву регистрацию не делегируют. Отдельный запрос на административную правку документации или структуры не означает запроса на регистрацию результатов задачи.
+To record results, **only the root agent reads the [registry maintenance instructions](orchestrate-subagents/references/registry-maintenance.md), and only following a separate, explicit user request after the retrospective and aggregation across the entire tree are complete**. Only then does the root agent open the registry and carry out the requested operation. Do not delegate registry entries to a subtree. A separate request to edit documentation or structure for administrative purposes is not a request to record the task results in the registry.
 
-Реестр разделён на две части:
+The registry has two parts:
 
-- [Индекс гипотез](orchestrate-subagents/references/improvement-hypotheses.md) — навигатор по темам и их синонимам. На каждую гипотезу H приходится одна строка со ссылкой на карточку.
-- В [каталоге гипотез](orchestrate-subagents/references/hypotheses/) каждой идее соответствует отдельная карточка `H-NNN.md`. Номер источника S указывают прямо у соответствующего свидетельства E. Там же при необходимости отмечают оговорки о происхождении или независимости наблюдения. Отдельных карточек источников нет.
+- The [hypothesis index](orchestrate-subagents/references/improvement-hypotheses.md) helps you find topics and their synonyms. Each hypothesis H has one row linking to its hypothesis card.
+- In the [hypothesis directory](orchestrate-subagents/references/hypotheses/), each idea has its own `H-NNN.md` hypothesis card. Put the source number S directly next to the corresponding piece of evidence E. Record any necessary caveats about the origin or independence of the observation in the same place. There are no separate source cards.
 
-Свидетельства обезличивают только при регистрации, а не при ретроспективе. Подробности исходного случая в реестр не переносят. Наличие ссылок не разрешает предварительно читать даже индекс; накопление записей не разрешает менять скилл.
+Anonymize evidence only when recording it in the registry, not during the retrospective. Do not carry details of the original case into the registry. The presence of links does not authorize opening even the index ahead of time. The accumulation of entries does not authorize changing the skill.
 
-## Лицензия
+## License
 
 [MIT](LICENSE).

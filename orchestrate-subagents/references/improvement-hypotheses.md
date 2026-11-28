@@ -1,31 +1,31 @@
-# Указатель гипотез улучшения
+# Improvement Hypothesis Index
 
-Одна строка — одна идея, независимо от числа случаев или статуса. Если номер известен, переходи прямо к карточке. Иначе ищи по проблеме и предлагаемой мере, включая соседние темы и синонимы. Статус, счётчик, свидетельства и решения хранятся только в карточке. Порядок доступа и записи — в [инструкции учёта](registry-maintenance.md).
+Each idea gets one line, regardless of the number of cases or its status. If you know the ID, go directly to the hypothesis card. Otherwise, search by problem and proposed measure, including related topics and synonyms. Status, count, evidence, and decisions are stored only in the card. See the [registry maintenance instructions](registry-maintenance.md) for how to access and update the registry.
 
-## Цель, ожидания и план
+## Goals, expectations, and planning
 
-- [H-001](hypotheses/H-001.md) — подмена цели → до декомпозиции согласовать существенное изменение формата или объёма; сокращение, прототип вместо результата.
-- [H-002](hypotheses/H-002.md) — тиражирование непроверенного замысла → сначала испытать представительный сквозной образец; ранняя проба, прототип, основной цикл.
-- [H-005](hypotheses/H-005.md) — поздняя обратная связь → разрешить промежуточный показ пользователю без объявления готовности; ожидания, отзыв.
-- [H-009](hypotheses/H-009.md) — существенная область результата отсутствует в плане → проверить покрытие требований графом работ; декомпозиция, полнота.
-- [H-012](hypotheses/H-012.md) — неясно, как исследовать предметный риск → выбрать метод и эталон; референс, образец, эксперт, инструмент, профильный скилл.
+- [H-001](hypotheses/H-001.md) — a different goal is substituted for the original → agree on material changes to format or scope before breaking down the task; scope reduction, prototype in place of the deliverable.
+- [H-002](hypotheses/H-002.md) — an untested design is replicated → test a representative end-to-end example first; early trial, prototype, main workflow.
+- [H-005](hypotheses/H-005.md) — feedback arrives late → allow an interim demonstration to the user without declaring readiness; expectations, feedback.
+- [H-009](hypotheses/H-009.md) — a material area of the deliverable is missing from the plan → check that the subtask graph covers the requirements; decomposition, completeness.
+- [H-012](hypotheses/H-012.md) — it is unclear how to investigate a domain-specific risk → choose a method and a benchmark; reference, example, expert, tool, domain-specific skill.
 
-## Делегирование и передача работы
+## Delegation and handoff
 
-- [H-004](hypotheses/H-004.md) — у целого нет ответственного → сохранить ответственность координатора за интеграцию и приёмку; владение результатом.
-- [H-006](hypotheses/H-006.md) — растёт каскад проверок → обосновать делегирование и повторы конкретным риском; глубина дерева, рекурсия, стоимость.
-- [H-011](hypotheses/H-011.md) — дефицит общего ресурса или два владельца → предусмотреть резерв и явную передачу ответственности; переназначение, лимит.
-- [H-013](hypotheses/H-013.md) — отправленный результат недоступен получателю → передавать самодостаточный итог и отмечать пробел; потерянный отчёт, передача материалов.
+- [H-004](hypotheses/H-004.md) — no one owns the whole deliverable → keep the coordinator accountable for integration and acceptance; ownership.
+- [H-006](hypotheses/H-006.md) — verification cascades → justify delegation and repeat checks with a specific risk; tree depth, recursion, cost.
+- [H-011](hypotheses/H-011.md) — a shared resource is scarce or two people own the same work → plan a fallback and explicitly transfer ownership; reassignment, limits.
+- [H-013](hypotheses/H-013.md) — the recipient cannot access a result that was sent → hand off a self-contained result and flag the gap; missing report, transfer of materials.
 
-## Стыки и развитие результата
+## Integration and extensibility
 
-- [H-007](hypotheses/H-007.md) — части несовместимы → проверить контракт на реальном соседе и граничном случае; интеграция, формат, единицы, побочные эффекты.
-- [H-010](hypotheses/H-010.md) — текущее решение трудно развивать → испытать представительное расширение; архитектура, изменяемость, добавление элемента.
+- [H-007](hypotheses/H-007.md) — parts are incompatible → test the contract with a real adjoining component and an edge case; integration, format, units, side effects.
+- [H-010](hypotheses/H-010.md) — the current solution is difficult to extend → try a representative extension; architecture, ease of modification, adding an element.
 
-## Приёмка и доказательства
+## Acceptance and evidence
 
-- [H-003](hypotheses/H-003.md) — локальный успех выдан за достижение цели → дать два вывода: корректность и соответствие исходному запросу; полнота, готовность.
-- [H-008](hypotheses/H-008.md) — внутренний тест вместо обычного использования → проверить штатный маршрут методом, соответствующим критерию; ввод, точка входа, сквозная проверка.
-- [H-014](hypotheses/H-014.md) — смешаны проверки разных состояний → установить проверяемую версию; ревизия, снимок, устаревший результат.
-- [H-015](hypotheses/H-015.md) — успешный тест скрыл известное возражение → отдельно разрешить противоречие; отрицательное наблюдение, исправление, блокирующее замечание.
-- [H-016](hypotheses/H-016.md) — чужой отчёт выдан за собственную проверку → установить происхождение и границы свидетельства; независимость, пересказ, первичный материал.
+- [H-003](hypotheses/H-003.md) — local success is presented as meeting the goal → give two conclusions: correctness and alignment with the original request; completeness, readiness.
+- [H-008](hypotheses/H-008.md) — an internal test substitutes for normal use → verify the normal user journey with a method suited to the criterion; input, entry point, end-to-end check.
+- [H-014](hypotheses/H-014.md) — checks against different states are mixed → identify the version under review; revision, snapshot, stale result.
+- [H-015](hypotheses/H-015.md) — a passing test masks a known objection → resolve the contradiction separately; negative finding, correction, blocking issue.
+- [H-016](hypotheses/H-016.md) — someone else's report is presented as firsthand verification → establish the provenance and limits of the evidence; independence, secondhand account, primary material.

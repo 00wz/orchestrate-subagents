@@ -1,14 +1,14 @@
-# Доработка и поддержка скилла
+# Skill Improvement and Maintenance
 
-Ретроспектива собирает собственную оценку и предложения, а не является разрешением менять скилл или вносить записи в реестр.
+The retrospective gathers your own assessment and suggestions. It does not authorize changes to the skill or entries in the registry.
 
-## Независимая оценка и агрегация дерева
+## Independent Assessment and Aggregation Across the Tree
 
-До получения дочерних оценок сохрани собственную оценку и предложения в сообщении сессии или отдельном артефакте задачи вне распространяемого репозитория скилла. Не читай реестр и инструкцию работы с ним при выполнении этой ретроспективы; не получай пересказ накопленных гипотез. Если их содержание уже известно, отметь это в собственной фиксации.
+Before receiving assessments from child subagents, record your own assessment and suggestions in a session message or a separate task artifact outside the repository that distributes the skill. Do not read the registry or its instructions during this retrospective, and do not receive a summary of the accumulated hypotheses. If you already know their contents, note that in your own record.
 
-1. Честно оцени пользу скилла по опыту выполненной задачи: что помогло, что помешало, какие ожидания не подтвердились. Используй запрос пользователя, ход работы, артефакты и фактическую обратную связь. Отделяй собственные ошибки применения от недостатков инструкции.
-2. Разработай собственные предложения, включая удаление вредных, неактуальных, неподтвердившихся и дублирующих положений. Для каждого зафиксируй наблюдаемую проблему, предлагаемое изменение, причинное объяснение, ожидаемую пользу, имеющиеся свидетельства и ограничения вывода. Скилл применим к любой предметной задаче: избегай правил, полезных только одному проекту. Отсутствие предложений — допустимый результат; не придумывай их ради заполнения документа.
-3. Запроси прочтение этой инструкции дочерними субагентами только из числа использовавших скилл.
-4. Дополни собственную оценку и предложения полезными оценками и предложениями дочерних субагентов, отфильтровав их по обоснованности, относимости и недублированию. Существенные расхождения сохраняй; не отбрасывай неудобные наблюдения. Сохрани собственную исходную фиксацию и происхождение полезных дополнений. Верни итоговую оценку и предложения родительскому агенту либо пользователю.
+1. Assess the skill's usefulness honestly based on the completed task: what helped, what got in the way, and which expectations were not borne out. Use the user's request, the course of the work, the artifacts, and actual feedback. Distinguish your own mistakes in applying the skill from shortcomings in its instructions.
+2. Develop your own suggestions, including removing harmful, outdated, unsubstantiated, or redundant guidance. For each suggestion, record the observed problem, the proposed change, the causal explanation, the expected benefit, the available evidence, and the limits of the conclusion. The skill applies to tasks in any domain; avoid rules that are useful only for a single project. Having no suggestions is an acceptable outcome. Do not invent them just to fill the document.
+3. Ask only the child subagents that used the skill to read these instructions.
+4. Supplement your own assessment and suggestions with useful assessments and suggestions from child subagents. Filter their input for how well supported and relevant it is, and remove duplicates. Preserve material disagreements; do not discard inconvenient observations. Keep your original record and the source of any useful additions. Return the final assessment and suggestions to the parent agent or the user.
 
-[Инструкцию работы с реестром](registry-maintenance.md) читай только по явному запросу пользователя.
+Read the [registry maintenance instructions](registry-maintenance.md) only at the user's explicit request.
