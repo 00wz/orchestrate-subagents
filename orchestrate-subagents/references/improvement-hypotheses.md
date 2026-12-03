@@ -9,6 +9,8 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-005](hypotheses/H-005.md) — feedback arrives late → allow an interim demonstration to the user without declaring readiness; expectations, feedback.
 - [H-009](hypotheses/H-009.md) — a material area of the deliverable is missing from the plan → check that the subtask graph covers the requirements; decomposition, completeness.
 - [H-012](hypotheses/H-012.md) — it is unclear how to investigate a domain-specific risk → choose a method and a benchmark; reference, example, expert, tool, domain-specific skill.
+- [H-017](hypotheses/H-017.md) — necessary external prerequisites are missing at acceptance → identify and request them early; user-owned inputs, access, configuration, permissions, test environment.
+- [H-018](hypotheses/H-018.md) — domain-dependent branches overlook useful specialist resources → assess available and discoverable tools before implementation; skill discovery, documentation services, compatibility, shared readiness.
 
 ## Delegation and handoff
 
@@ -16,11 +18,13 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-006](hypotheses/H-006.md) — verification cascades → justify delegation and repeat checks with a specific risk; tree depth, recursion, cost.
 - [H-011](hypotheses/H-011.md) — a shared resource is scarce or two people own the same work → plan a fallback and explicitly transfer ownership; reassignment, limits.
 - [H-013](hypotheses/H-013.md) — the recipient cannot access a result that was sent → hand off a self-contained result and flag the gap; missing report, transfer of materials.
+- [H-021](hypotheses/H-021.md) — a failed or stalled critical branch leaves dependents waiting → use checkpoints and an explicit recovery path; progress reporting, interruption, replacement assignee, fallback.
 
 ## Integration and extensibility
 
 - [H-007](hypotheses/H-007.md) — parts are incompatible → test the contract with a real adjoining component and an edge case; integration, format, units, side effects.
 - [H-010](hypotheses/H-010.md) — the current solution is difficult to extend → try a representative extension; architecture, ease of modification, adding an element.
+- [H-019](hypotheses/H-019.md) — a technically uncertain external integration is implemented before its feasibility is established → test a small real-dependency journey early; unfamiliar runtime, external service, operational risk.
 
 ## Acceptance and evidence
 
@@ -29,3 +33,4 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-014](hypotheses/H-014.md) — checks against different states are mixed → identify the version under review; revision, snapshot, stale result.
 - [H-015](hypotheses/H-015.md) — a passing test masks a known objection → resolve the contradiction separately; negative finding, correction, blocking issue.
 - [H-016](hypotheses/H-016.md) — someone else's report is presented as firsthand verification → establish the provenance and limits of the evidence; independence, secondhand account, primary material.
+- [H-020](hypotheses/H-020.md) — a permissive substitute yields a false-positive integration check → test a representative violation of the verified real behavior; negative control, mock fidelity, external dependency.
