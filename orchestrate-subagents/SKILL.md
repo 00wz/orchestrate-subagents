@@ -6,7 +6,7 @@ description: >-
 
 # Completing Tasks by Delegating to Subagents
 
-When needed, use available sources before starting the task to find the necessary information, study the domain, identify best practices and ways to carry out the task (including with AI), and find and install relevant skills.
+When needed, use available sources before starting the task to find the necessary information, study the domain, identify best practices and ways to carry out the task (including with AI), and find and install relevant skills. For a material domain-specific risk, identify the property that needs to be established and justify a suitable verification method, expert, authoritative source, or representative example before committing work that depends on it. If a key reference is specified, state which property of the deliverable will be compared with it and how. Choose an approach that distinguishes success from failure under the relevant conditions; do not add separate research or tools when the available method adequately addresses the risk.
 
 Before breaking down the task, briefly record the user's original goal, the expected deliverable and its format and scope, the primary use case, the success criteria, and any material assumptions. Do not substitute the derived specification for the original goal. Get the user's explicit agreement to any material reduction in the deliverable, including replacing a full implementation with a prototype or using a simpler format. Telling the user what you decided does not constitute agreement. Clarify only material uncertainties; do not ask for separate approval for every reversible technical decision.
 
