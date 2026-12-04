@@ -11,6 +11,8 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-012](hypotheses/H-012.md) — it is unclear how to investigate a domain-specific risk → choose a method and a benchmark; reference, example, expert, tool, domain-specific skill.
 - [H-017](hypotheses/H-017.md) — necessary external prerequisites are missing at acceptance → identify and request them early; user-owned inputs, access, configuration, permissions, test environment.
 - [H-018](hypotheses/H-018.md) — domain-dependent branches overlook useful specialist resources → assess available and discoverable tools before implementation; skill discovery, documentation services, compatibility, shared readiness.
+- [H-022](hypotheses/H-022.md) — implementation alternatives are not compared → choose reuse, adaptation or bespoke implementation against actual constraints; reference implementations, examples, existing components, libraries.
+- [H-025](hypotheses/H-025.md) — limited feature scope is mistaken for disposable quality → establish applicable quality expectations independently of scope; prototype, maintainability, testability, downstream use.
 
 ## Delegation and handoff
 
@@ -19,6 +21,8 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-011](hypotheses/H-011.md) — a shared resource is scarce or two people own the same work → plan a fallback and explicitly transfer ownership; reassignment, limits.
 - [H-013](hypotheses/H-013.md) — the recipient cannot access a result that was sent → hand off a self-contained result and flag the gap; missing report, transfer of materials.
 - [H-021](hypotheses/H-021.md) — a failed or stalled critical branch leaves dependents waiting → use checkpoints and an explicit recovery path; progress reporting, interruption, replacement assignee, fallback.
+- [H-023](hypotheses/H-023.md) — transient assignments lose context before integrated acceptance → retain accountable domain owners through integration and fixes; subdomains, continuity, maintenance.
+- [H-024](hypotheses/H-024.md) — unnecessary implementation prescriptions discourage initiative → specify outcomes and binding constraints while allowing justified alternatives; delegation, design autonomy, concrete contracts.
 
 ## Integration and extensibility
 
