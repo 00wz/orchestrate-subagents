@@ -23,6 +23,7 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-021](hypotheses/H-021.md) — a failed or stalled critical branch leaves dependents waiting → use checkpoints and an explicit recovery path; progress reporting, interruption, replacement assignee, fallback.
 - [H-023](hypotheses/H-023.md) — transient assignments lose context before integrated acceptance → retain accountable domain owners through integration and fixes; subdomains, continuity, maintenance.
 - [H-024](hypotheses/H-024.md) — unnecessary implementation prescriptions discourage initiative → specify outcomes and binding constraints while allowing justified alternatives; delegation, design autonomy, concrete contracts.
+- [H-026](hypotheses/H-026.md) — coordination and local decisions concentrate at the root → delegate coordination authority through a responsibility hierarchy alongside the dependency graph; workstream leads, recursive delegation, direct coordination, escalation, milestones, micromanagement, context cost.
 
 ## Integration and extensibility
 
