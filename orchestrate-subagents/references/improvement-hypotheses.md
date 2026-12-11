@@ -13,6 +13,7 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-018](hypotheses/H-018.md) — domain-dependent branches overlook useful specialist resources → assess available and discoverable tools before implementation; skill discovery, documentation services, compatibility, shared readiness.
 - [H-022](hypotheses/H-022.md) — implementation alternatives are not compared → choose reuse, adaptation or bespoke implementation against actual constraints; reference implementations, examples, existing components, libraries.
 - [H-025](hypotheses/H-025.md) — limited feature scope is mistaken for disposable quality → establish applicable quality expectations independently of scope; prototype, maintainability, testability, downstream use.
+- [H-027](hypotheses/H-027.md) — a narrow modification changes neighboring properties unnecessarily → record and check the material properties to preserve against the existing result; baseline, collateral change, unchanged appearance and behavior, regression.
 
 ## Delegation and handoff
 
@@ -24,6 +25,7 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-023](hypotheses/H-023.md) — transient assignments lose context before integrated acceptance → retain accountable domain owners through integration and fixes; subdomains, continuity, maintenance.
 - [H-024](hypotheses/H-024.md) — unnecessary implementation prescriptions discourage initiative → specify outcomes and binding constraints while allowing justified alternatives; delegation, design autonomy, concrete contracts.
 - [H-026](hypotheses/H-026.md) — coordination and local decisions concentrate at the root → delegate coordination authority through a responsibility hierarchy alongside the dependency graph; workstream leads, recursive delegation, direct coordination, escalation, milestones, micromanagement, context cost.
+- [H-028](hypotheses/H-028.md) — inherited history may consume context or anchor a new assignee, yet omit essential requirements → select a fresh, inherited or continued context deliberately and give a self-contained brief; clean context, selective transfer, reviewer independence, continuity.
 
 ## Integration and extensibility
 
