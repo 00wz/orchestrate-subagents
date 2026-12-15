@@ -41,3 +41,4 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-015](hypotheses/H-015.md) — a passing test masks a known objection → resolve the contradiction separately; negative finding, correction, blocking issue.
 - [H-016](hypotheses/H-016.md) — someone else's report is presented as firsthand verification → establish the provenance and limits of the evidence; independence, secondhand account, primary material.
 - [H-020](hypotheses/H-020.md) — a permissive substitute yields a false-positive integration check → test a representative violation of the verified real behavior; negative control, mock fidelity, external dependency.
+- [H-029](hypotheses/H-029.md) — a reviewer sees the author's preferred verdict before assessing the work → isolate the initial assessment from inherited discussion and proposed conclusions; independent review, clean context, anchoring, self-review.
