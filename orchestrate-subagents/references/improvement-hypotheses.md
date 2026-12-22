@@ -14,6 +14,9 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-022](hypotheses/H-022.md) — implementation alternatives are not compared → choose reuse, adaptation or bespoke implementation against actual constraints; reference implementations, examples, existing components, libraries.
 - [H-025](hypotheses/H-025.md) — limited feature scope is mistaken for disposable quality → establish applicable quality expectations independently of scope; prototype, maintainability, testability, downstream use.
 - [H-027](hypotheses/H-027.md) — a narrow modification changes neighboring properties unnecessarily → record and check the material properties to preserve against the existing result; baseline, collateral change, unchanged appearance and behavior, regression.
+- [H-032](hypotheses/H-032.md) — a small continuation may bypass orchestration → signal role and continuity in the skill name and description; discovery, activation, iterative work, terminal role.
+- [H-034](hypotheses/H-034.md) — open obligations disappear from recaps → maintain recoverable coordination state across context changes; compaction, resumption, handoff, decisions.
+- [H-036](hypotheses/H-036.md) — scope outgrows the original organization → revisit ownership and retire obsolete assignments after material changes; expansion, replanning, redirection.
 
 ## Delegation and handoff
 
@@ -26,6 +29,9 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-024](hypotheses/H-024.md) — unnecessary implementation prescriptions discourage initiative → specify outcomes and binding constraints while allowing justified alternatives; delegation, design autonomy, concrete contracts.
 - [H-026](hypotheses/H-026.md) — coordination and local decisions concentrate at the root → delegate coordination authority through a responsibility hierarchy alongside the dependency graph; workstream leads, recursive delegation, direct coordination, escalation, milestones, micromanagement, context cost.
 - [H-028](hypotheses/H-028.md) — inherited history may consume context or anchor a new assignee, yet omit essential requirements → select a fresh, inherited or continued context deliberately and give a self-contained brief; clean context, selective transfer, reviewer independence, continuity.
+- [H-030](hypotheses/H-030.md) — operational work crowds out oversight → separate orchestration from execution while retaining accountability; division of labor, integration, investigation, debugging.
+- [H-031](hypotheses/H-031.md) — small requests accumulate at the coordinator → hand indivisible work intact to a terminal executor; atomic tasks, follow-ups, recursion, role assignment.
+- [H-033](hypotheses/H-033.md) — routine detail flows up the tree → report decisions, risks and inspectable evidence rather than operational histories; concise reporting, escalation, context load.
 
 ## Integration and extensibility
 
@@ -42,3 +48,4 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-016](hypotheses/H-016.md) — someone else's report is presented as firsthand verification → establish the provenance and limits of the evidence; independence, secondhand account, primary material.
 - [H-020](hypotheses/H-020.md) — a permissive substitute yields a false-positive integration check → test a representative violation of the verified real behavior; negative control, mock fidelity, external dependency.
 - [H-029](hypotheses/H-029.md) — a reviewer sees the author's preferred verdict before assessing the work → isolate the initial assessment from inherited discussion and proposed conclusions; independent review, clean context, anchoring, self-review.
+- [H-035](hypotheses/H-035.md) — a finished review is mistaken for acceptance → track each independent conclusion through correction and recheck; readiness, approval, blocked, premature closure.
