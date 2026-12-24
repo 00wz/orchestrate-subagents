@@ -20,9 +20,17 @@ Before writing, ask whether a reader who has not seen the original project will 
 
 1. **Find the idea, not the session.** If you know the `H` ID, open `hypotheses/H-NNN.md` directly. Otherwise, search the [index](improvement-hypotheses.md) by problem, action, and synonyms. Check neighboring topics if the proposal spans more than one. Read only the candidate cards. If the search is ambiguous or finds nothing, compare the wording against the other short index entries; do not read all the evidence in sequence. Matching words do not necessarily mean the problem and proposed measure are the same.
 2. **Establish the source.** One unit of experience is one completed task in the domain, in its original session. Continuations in other sessions, participants, repeat checks, and later clarifications all belong to the same `S`. If an ID has already been assigned, use the one in the task materials. For a genuinely new case, search the cards only for `S` IDs in evidence lines and take the next number after the highest one (the first is `S-001`). Record it in the task materials or tell whoever holds them. No separate source file is needed. When merging copies, check for collisions **before** writing. If the provenance or previous ID cannot be recovered, do not create a supposedly independent case: defer recording it, or add only an uncounted clarification to an established source.
-3. **Match the proposal.** If the problem and measure are the same, add to the existing card; repeating the same observation from the same `S` adds nothing. For a clarification from the same case, append a correction to the existing `E`. A different measure with materially different meaning gets a new card with a new `H` and a cross-reference if needed. When merging or superseding cards, preserve the old IDs, decision, and links. Do not double-count sources or automatically transfer confirmations to a proposal whose meaning has changed.
+3. **Match the proposal.** If the problem and measure are the same, add to the existing card; repeating the same observation from the same `S` adds nothing. For a clarification from the same case, append a correction to the existing `E` without rewriting the original observation or assessment. [Review the formulation](#revising-a-hypothesis) against the accumulated evidence. When merging or superseding cards, preserve the old IDs, decisions and links.
 4. **Make the smallest change needed.** Assign a new hypothesis the next number after the highest `H` in the index, give it its own card, and add exactly one searchable line under the appropriate topic. If you rename a hypothesis, keep its ID and update the same line. Assign new evidence the next `E` number within the card. Do not reuse assigned IDs. Put the case ID `S` next to `E` without a link. Add a provenance caveat directly to the evidence only if it affects its weight or whether it counts: for example, the proposal was made before the cards were read, but agreement came later. When adding evidence, do not rewrite the index if the meaning and search terms are unchanged.
-5. **Check the entry.** An index link points to one card. Every `E` has an `S`, and the same case has the same ID in all cards. The counter matches the number of **distinct counted** `S` IDs in the card. A correction or later agreement does not become a new confirmation. Apply the filter for transferable content to the changed lines, including titles and links. Tell the user what was added, what was deliberately not counted, which questions remain open, and whether the rule currently in force changed.
+5. **Check the entry.** An index link points to one card. Every `E` has an `S`, and the same case has the same ID in all cards. The counter matches the number of **distinct counted** `S` IDs in the card after applying recorded corrections. A correction or later agreement does not become a new confirmation. Apply the filter for transferable content to the changed lines, including titles and links. Tell the user what was added, what was deliberately not counted, which questions remain open, and whether the rule currently in force changed.
+
+## Revising a hypothesis
+
+The proposal is a synthesis of the evidence, not a quotation from the first contributor. When adding evidence and again before acceptance, review the problem, proposed action, rationale, scope, expected benefit and limitations.
+
+- **Same measure:** Improve wording in place. Clarify applicability or remove unsupported assumptions as the evidence warrants. For revisions beyond copyediting, record what changed and why under **Decisions and corrections**. Reassess each existing `E` against the revised proposal, noting any change in counting by `E` ID without overwriting the original record. Recalculate the count of distinct qualifying `S` IDs using those corrections. If a pending proposal falls below the threshold, return it to **collecting evidence**.
+- **Different measure:** A materially different solution or an addition that could be adopted independently belongs in a separate hypothesis. Use a matching card or create a new `H` and cross-reference it as needed. Do not double-count sources or automatically transfer confirmations. Changing a recommendation into an obligation is a substantive change, not a wording fix.
+- **Existing rule:** A proposal to weaken or remove an adopted rule needs its own hypothesis linked to that rule and its original card, if any. Preserve the earlier decision. Apply the same evidence threshold and acceptance procedure as for an addition. A lack of demonstrated benefit alone does not establish harm or redundancy. Revising a card does not itself change the rule in force.
 
 ## How to weigh evidence and make decisions
 
@@ -30,6 +38,15 @@ Before writing, ask whether a reader who has not seen the original project will 
 - Distinguish firsthand observation, direct feedback, reviewed material, and secondhand accounts. Preserve conflicting results, limitations, and negative or null effects. Inaccessibility of primary material does not refute the evidence, but it does not justify claiming to have verified it firsthand. **Observed problem ≠ expected benefit ≠ verified effect.** Record the need for a rule separately from what happened when the rule was later applied.
 - Statuses: **collecting evidence**, **threshold met — review required**, **being tested**, **accepted**, **rejected**, **superseded**. Do not delete closed cards; they are still useful for finding duplicates. By default, **three independent confirmations of need** make a hypothesis eligible for review, not for implementation. Before deciding, assess causality, counterevidence, transferability, and the cost of the measure. If the effect has not been tested, propose a limited test rather than promising a benefit.
 - Accepting a registry hypothesis requires meeting the threshold, completing the analysis, and receiving **a separate, explicit request from the user**. In the card, tie the decision to the confirmations and rationale, include a relative link to the changed instructions, and record the result of any follow-up verification. Record a negative result just as you would a positive one. Editorial review of the wording does not demonstrate an effect in practice. Directly editing the procedure does not waive these requirements for other proposals.
+
+## Applying an accepted change
+
+Implement only the supported scope of the accepted measure. Adapt the wording for clarity, brevity and consistency with the skill. Do not introduce new requirements, restrictions, exceptions, implementation mechanisms or conditions of applicability, or change the force of an existing instruction, unless the accepted measure specifically covers that change. Handle any additional idea separately through the proposal and acceptance process.
+
+Check the full change, including deletions and replacements, in both directions:
+
+1. **From the hypothesis to the skill:** Is every material part of the accepted measure represented, with the same scope, exceptions and degree of obligation?
+2. **From the skill to the hypothesis:** Which part of the accepted measure justifies each change in behavior? Check neighboring rules for side effects, including permission becoming obligation or advice becoming prohibition. Revert any unsupported change before finalizing.
 
 ## Minimum format
 
@@ -40,6 +57,7 @@ Before writing, ask whether a reader who has not seen the original project will 
 ```markdown
 # H-NNN. Short name of the measure
 - Status: collecting evidence.
+- Change type (optional): add / modify / weaken / remove / merge.
 - Proposal and rationale:
 - Expected benefit and limitations (potential harm or limits of applicability):
 - Independent confirmations of need: 0 / 3.
