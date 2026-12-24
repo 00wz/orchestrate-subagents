@@ -32,12 +32,14 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-030](hypotheses/H-030.md) — operational work crowds out oversight → separate orchestration from execution while retaining accountability; division of labor, integration, investigation, debugging.
 - [H-031](hypotheses/H-031.md) — small requests accumulate at the coordinator → hand indivisible work intact to a terminal executor; atomic tasks, follow-ups, recursion, role assignment.
 - [H-033](hypotheses/H-033.md) — routine detail flows up the tree → report decisions, risks and inspectable evidence rather than operational histories; concise reporting, escalation, context load.
+- [H-037](hypotheses/H-037.md) — individually cheap actions accumulate into recurring work → assess and assign the whole series, revisiting repeated exceptions; batching, follow-ups, cumulative cost, stopping condition.
 
 ## Integration and extensibility
 
 - [H-007](hypotheses/H-007.md) — parts are incompatible → test the contract with a real adjoining component and an edge case; integration, format, units, side effects.
 - [H-010](hypotheses/H-010.md) — the current solution is difficult to extend → try a representative extension; architecture, ease of modification, adding an element.
 - [H-019](hypotheses/H-019.md) — a technically uncertain external integration is implemented before its feasibility is established → test a small real-dependency journey early; unfamiliar runtime, external service, operational risk.
+- [H-038](hypotheses/H-038.md) — checks consume incomplete parallel edits → coordinate publication or signal readiness of the affected inputs before integration; shared state, intermediate changes, handoff, stable window.
 
 ## Acceptance and evidence
 
