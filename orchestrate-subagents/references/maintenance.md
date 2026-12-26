@@ -1,16 +1,17 @@
 # Skill Improvement and Maintenance
 
-The retrospective gathers your own assessment and suggestions. It does not authorize changes to the skill or entries in the registry.
+A retrospective authorizes neither edits nor registry entries. Until it ends, do not consult the registry, its instructions or summaries of its hypotheses. Disclose any prior knowledge in your initial record.
 
-## Independent Assessment and Aggregation Across the Tree
+## Independent assessment and aggregation
 
-Before receiving assessments from child subagents, record your own assessment and suggestions in a session message or a separate task artifact outside the repository that distributes the skill. Do not read the registry or its instructions during this retrospective, and do not receive a summary of the accumulated hypotheses. If you already know their contents, note that in your own record.
+1. **Record your own assessment before receiving child assessments.** Use a session message or task artifact outside the skill repository. Compare the request, work, artifacts and feedback. What helped, hindered or fell short? Distinguish mistakes in applying instructions from problems caused or aggravated by following them.
+2. Separate observations, evidence and limits from your proposed action or objection. For each proposed instruction, identify the problem, why current guidance falls short and how the change would help. Prefer revising existing guidance. Propose only transferable changes; it is fine to propose none.
+3. Only then ask direct children who used the skill to read these instructions and do the same. Combine relevant, supported findings without duplicating them. Preserve your initial record, sources of additions and material disagreements. Subagents return their synthesis to their parent.
 
-1. Assess the skill's usefulness honestly based on the completed task: what helped, what got in the way, and which expectations were not borne out. Use the user's request, the course of the work, the artifacts, and actual feedback. Distinguish your own mistakes in applying the skill from shortcomings in its instructions.
-2. Develop your own suggestions. Ask whether following an existing instruction caused or aggravated the problem. Before proposing a new rule, consider whether clarifying, simplifying, combining, weakening or removing existing guidance would address it. Look for harmful, redundant, outdated or unsubstantiated guidance and for costs disproportionate to the benefit. Lack of demonstrated benefit alone does not establish a need for removal.
+## Root only: one pass after aggregation
 
-   For each suggestion, record the observed problem, the proposed change, the causal explanation, the expected benefit, the available evidence, and the limits of the conclusion. The skill applies to tasks in any domain; avoid rules that are useful only for a single project. Having no suggestions is an acceptable outcome. Do not invent them just to fill the document.
-3. Ask only the child subagents that used the skill to read these instructions.
-4. Supplement your own assessment and suggestions with useful assessments and suggestions from child subagents. Filter their input for how well supported and relevant it is, and remove duplicates. Preserve material disagreements; do not discard inconvenient observations. Keep your original record and the source of any useful additions. Return the final assessment and suggestions to the parent agent or the user.
+Before reporting to the user, review each sentence of the skill as used, including its description. For each distinct instruction, ask: did its condition arise, was it followed, which decision did it change, and what benefit, cost or harm can the evidence establish?
 
-Read the [registry maintenance instructions](registry-maintenance.md) only at the user's explicit request.
+Distinguish no opportunity, missed use and uncertain effect from redundancy or harm. Consider condensing, merging, clarifying, weakening or removing guidance. Distinguish wording changes from changes in behavior. Report only material findings, not a checklist per run. Non-use alone does not justify removal.
+
+Read the [registry instructions](registry-maintenance.md) only on a separate, explicit user request.

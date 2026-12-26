@@ -17,6 +17,8 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-032](hypotheses/H-032.md) — a small continuation may bypass orchestration → signal role and continuity in the skill name and description; discovery, activation, iterative work, terminal role.
 - [H-034](hypotheses/H-034.md) — open obligations disappear from recaps → maintain recoverable coordination state across context changes; compaction, resumption, handoff, decisions.
 - [H-036](hypotheses/H-036.md) — scope outgrows the original organization → revisit ownership and retire obsolete assignments after material changes; expansion, replanning, redirection.
+- [H-040](hypotheses/H-040.md) — a human decision can block only part of the work → map the decision to its dependent branches and evidence of completion; user input, authorization, acceptance, external gate.
+- [H-041](hypotheses/H-041.md) — general preparation advice broadens the core → remove generic research and skill setup advice while retaining risk-specific verification; scope, brevity, discovery, installation.
 
 ## Delegation and handoff
 
@@ -25,21 +27,25 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-011](hypotheses/H-011.md) — a shared resource is scarce or two people own the same work → plan a fallback and explicitly transfer ownership; reassignment, limits.
 - [H-013](hypotheses/H-013.md) — the recipient cannot access a result that was sent → hand off a self-contained result and flag the gap; missing report, transfer of materials.
 - [H-021](hypotheses/H-021.md) — a failed or stalled critical branch leaves dependents waiting → use checkpoints and an explicit recovery path; progress reporting, interruption, replacement assignee, fallback.
-- [H-023](hypotheses/H-023.md) — transient assignments lose context before integrated acceptance → retain accountable domain owners through integration and fixes; subdomains, continuity, maintenance.
+- [H-023](hypotheses/H-023.md) — responsibility resets as existing work expands → return related extensions and regression checks to the established owner; continuity, follow-ups, iterations, maintenance.
 - [H-024](hypotheses/H-024.md) — unnecessary implementation prescriptions discourage initiative → specify outcomes and binding constraints while allowing justified alternatives; delegation, design autonomy, concrete contracts.
 - [H-026](hypotheses/H-026.md) — coordination and local decisions concentrate at the root → delegate coordination authority through a responsibility hierarchy alongside the dependency graph; workstream leads, recursive delegation, direct coordination, escalation, milestones, micromanagement, context cost.
 - [H-028](hypotheses/H-028.md) — inherited history may consume context or anchor a new assignee, yet omit essential requirements → select a fresh, inherited or continued context deliberately and give a self-contained brief; clean context, selective transfer, reviewer independence, continuity.
-- [H-030](hypotheses/H-030.md) — operational work crowds out oversight → separate orchestration from execution while retaining accountability; division of labor, integration, investigation, debugging.
+- [H-030](hypotheses/H-030.md) — operational work crowds out oversight → delegate substantial execution that competes with coordination; division of labor, mixed roles, integration, accountability.
 - [H-031](hypotheses/H-031.md) — small requests accumulate at the coordinator → hand indivisible work intact to a terminal executor; atomic tasks, follow-ups, recursion, role assignment.
 - [H-033](hypotheses/H-033.md) — routine detail flows up the tree → report decisions, risks and inspectable evidence rather than operational histories; concise reporting, escalation, context load.
-- [H-037](hypotheses/H-037.md) — individually cheap actions accumulate into recurring work → assess and assign the whole series, revisiting repeated exceptions; batching, follow-ups, cumulative cost, stopping condition.
+- [H-037](hypotheses/H-037.md) — individually cheap actions accumulate into recurring work → assess the series as a whole and reconsider ownership on recurrence; batching, follow-ups, cumulative cost, rechecks.
+- [H-039](hypotheses/H-039.md) — multi-step contributors must read instructions they cannot use → require the skill by delegation capability and decision role; non-atomic, recursion, terminal executor, mandatory loading.
+- [H-043](hypotheses/H-043.md) — state persists after a previous operation ends → verify resource availability for the next holder; reservation, release, shared environment, handoff.
 
 ## Integration and extensibility
 
 - [H-007](hypotheses/H-007.md) — parts are incompatible → test the contract with a real adjoining component and an edge case; integration, format, units, side effects.
-- [H-010](hypotheses/H-010.md) — the current solution is difficult to extend → try a representative extension; architecture, ease of modification, adding an element.
+- [H-010](hypotheses/H-010.md) — ease of extension is unclear → trace what a representative addition would change and how to verify it; architecture, compatibility, maintainability.
 - [H-019](hypotheses/H-019.md) — a technically uncertain external integration is implemented before its feasibility is established → test a small real-dependency journey early; unfamiliar runtime, external service, operational risk.
 - [H-038](hypotheses/H-038.md) — checks consume incomplete parallel edits → coordinate publication or signal readiness of the affected inputs before integration; shared state, intermediate changes, handoff, stable window.
+- [H-042](hypotheses/H-042.md) — parties agree to different proposals → designate who confirms the superseding terms; contract revision, conflicting assumptions, crossed messages.
+- [H-044](hypotheses/H-044.md) — an extension requires synchronized edits to repeated definitions → assign one source of truth or check consistency; modularity, ownership, duplicated limits, compatibility.
 
 ## Acceptance and evidence
 
