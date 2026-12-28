@@ -2,7 +2,7 @@
 
 ## Authority
 
-Only the root agent may read or edit the registry. After the [retrospective](maintenance.md), perform only the operation separately and explicitly requested by the user: analysis, recording evidence, review or adoption. Never delegate registry work or record a run automatically.
+Only the root agent may read or edit the registry, including the [cleanup queue](cleanup-candidates.md). After the [retrospective](maintenance.md), perform only the operation separately and explicitly requested by the user: analysis, recording findings, review, editorial cleanup or adoption. Recording covers evidence and cleanup candidates, not applying changes. Never delegate registry work or record a run automatically.
 
 A direct request to change the maintenance procedure or storage structure requires neither a task retrospective nor an evidence threshold. It supplies no evidence or authorization to adopt a hypothesis.
 
@@ -37,6 +37,12 @@ For a substantive revision of the same measure, record the old and new meaning a
 - Adoption requires the threshold, completed analysis and a **separate explicit user request**. Record the date, supporting evidence, rationale, limits, relative link to the changed rule and any follow-up results, including failures.
 
 ## Editing and pruning
+
+**Cleanup candidates.** During authorized recording, preserve a material question about an existing passage even when no harm or remedy is established. Use one line in the [cleanup queue](cleanup-candidates.md): a stable `C-NNN` identifier, a relative link and the passage's function, the concern and any limits on the observation. Reuse an existing entry for the same concern. A candidate is a question, not a vote. Neither a case count nor a proposed change is required. The queue is not a prerequisite for registering hypotheses.
+
+**Review.** On an explicit request, examine relevant candidates or a selected part of the active text, including passages with no prior entries. Check the available primary records for opportunities, actual use, protective effects and overlap. State the limits of coverage: silence in earlier reports does not establish non-use. Consider retaining, investigating, condensing, merging, clarifying, relocating, narrowing, replacing or removing the passage. Check for exceptions worth preserving. Review alone does not authorize edits.
+
+**Disposition.** Apply the rules below according to the effect of the change, not its size. Making required guidance optional can change behavior. When a hypothesis covers the proposed remedy, refer to its card rather than keeping a second evidence history. Never convert earlier observations into votes automatically. When authorized to close a candidate, preserve its identifier and disposition in the relevant card or change history and remove it from the pending list. Do not reuse retired identifiers.
 
 **Editorial cleanup** needs explicit user authorization and an equivalence check, not three cases. For each cut, merge or rewrite, locate the surviving meaning and look for a situation where the actor, action, conditions, exceptions or degree of obligation would differ. Check neighboring rules. If equivalence is uncertain, do not apply the edit as cleanup.
 

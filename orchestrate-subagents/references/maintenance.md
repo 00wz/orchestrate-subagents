@@ -1,6 +1,6 @@
 # Skill Improvement and Maintenance
 
-A retrospective authorizes neither edits nor registry entries. Until it ends, do not consult the registry, its instructions or summaries of its hypotheses. Disclose any prior knowledge in your initial record.
+A retrospective authorizes neither edits nor registry entries. Until it ends, do not consult the registry, the cleanup queue, their instructions or summaries of their contents. Disclose any prior knowledge in your initial record.
 
 ## Independent assessment and aggregation
 
@@ -10,8 +10,10 @@ A retrospective authorizes neither edits nor registry entries. Until it ends, do
 
 ## Root only: one pass after aggregation
 
-Before reporting to the user, review each sentence of the skill as used, including its description. For each distinct instruction, ask: did its condition arise, was it followed, which decision did it change, and what benefit, cost or harm can the evidence establish?
+Before reporting to the user, review each sentence of the skill as used, including its description, examples and explanations. Assess independently meaningful parts of a sentence separately. Did the condition arise? What did the passage change in a decision, action, safeguard or understanding? Distinguish no opportunity, unknown use, missed use, use without discernible added value, and observed effects, including costs or harm.
 
-Distinguish no opportunity, missed use and uncertain effect from redundancy or harm. Consider condensing, merging, clarifying, weakening or removing guidance. Distinguish wording changes from changes in behavior. Report only material findings, not a checklist per run. Non-use alone does not justify removal.
+Flag a sentence or clause when its contribution or place in the core is in doubt. A single concern from a user or agent can suffice, as can lack of a known use, repeated non-use, unclear applicability, overlap or reliance on an unavailable capability. No proof of harm, replacement text or minimum number of cases is required for nomination. Non-use alone can justify nomination, not removal.
+
+Distinguish wording changes from changes in behavior. Report only material findings, not a checklist or a quota of cuts.
 
 Read the [registry instructions](registry-maintenance.md) only on a separate, explicit user request.
