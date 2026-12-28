@@ -50,6 +50,8 @@ For a substantive revision of the same measure, record the old and new meaning a
 
 ## Applying an accepted change
 
+Before appending an accepted instruction, examine existing guidance addressing the same decisions or failure modes. Prefer integrating the change into that guidance when its meaning, scope, exceptions and force can be preserved without duplication.
+
 Check both directions: the edit must implement every material part of the accepted measure, and every changed instruction must be justified by it. Preserve its scope, exceptions and force. Revert unsupported additions, omissions and side effects before finalizing.
 
 ## Minimum format and checks
