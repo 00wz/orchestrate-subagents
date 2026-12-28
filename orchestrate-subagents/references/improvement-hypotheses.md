@@ -19,6 +19,8 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-036](hypotheses/H-036.md) — scope outgrows the original organization → revisit ownership and retire obsolete assignments after material changes; expansion, replanning, redirection.
 - [H-040](hypotheses/H-040.md) — a human decision can block only part of the work → map the decision to its dependent branches and evidence of completion; user input, authorization, acceptance, external gate.
 - [H-041](hypotheses/H-041.md) — general preparation advice broadens the core → remove generic research and skill setup advice while retaining risk-specific verification; scope, brevity, discovery, installation.
+- [H-045](hypotheses/H-045.md) — permission or technical access is mistaken for a personal prerequisite → verify completion or inapplicability before acting; authorization, human gate, external requirements.
+- [H-046](hypotheses/H-046.md) — a reduced trial removes the property at risk → preserve the critical dimension in the smallest useful example; scale, variation, contrast, prototype.
 
 ## Delegation and handoff
 
@@ -37,6 +39,7 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-037](hypotheses/H-037.md) — individually cheap actions accumulate into recurring work → assess the series as a whole and reconsider ownership on recurrence; batching, follow-ups, cumulative cost, rechecks.
 - [H-039](hypotheses/H-039.md) — multi-step contributors must read instructions they cannot use → require the skill by delegation capability and decision role; non-atomic, recursion, terminal executor, mandatory loading.
 - [H-043](hypotheses/H-043.md) — state persists after a previous operation ends → verify resource availability for the next holder; reservation, release, shared environment, handoff.
+- [H-050](hypotheses/H-050.md) — continuing assignments repeat setup → distinguish active unchanged instructions from missing or stale context; skill reload, reading frequency, resumption.
 
 ## Integration and extensibility
 
@@ -57,3 +60,6 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-020](hypotheses/H-020.md) — a permissive substitute yields a false-positive integration check → test a representative violation of the verified real behavior; negative control, mock fidelity, external dependency.
 - [H-029](hypotheses/H-029.md) — a reviewer sees the author's preferred verdict before assessing the work → isolate the initial assessment from inherited discussion and proposed conclusions; independent review, clean context, anchoring, self-review.
 - [H-035](hypotheses/H-035.md) — a finished review is mistaken for acceptance → track each independent conclusion through correction and recheck; readiness, approval, blocked, premature closure.
+- [H-047](hypotheses/H-047.md) — a check may not exercise its trigger → verify the condition separately from the response; test setup, observation window, reset, timing.
+- [H-048](hypotheses/H-048.md) — independent checks share a blind spot → challenge the critical assumption with another method; verification diversity, correlated errors.
+- [H-049](hypotheses/H-049.md) — a check changes after failing → preserve the discrepancy and justify the new test before rerunning; tolerance, relaxation, acceptance criterion.
