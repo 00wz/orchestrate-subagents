@@ -1,6 +1,6 @@
 # Improvement Hypothesis Index
 
-Each idea gets one line, regardless of the number of cases or its status. If you know the ID, go directly to the hypothesis card. Otherwise, search by problem and proposed measure, including related topics and synonyms. Status, count, evidence, and decisions are stored only in the card. See the [registry maintenance instructions](registry-maintenance.md) for how to access and update the registry.
+Each idea gets one line, regardless of the number of cases or its status. If you know the ID, go directly to the hypothesis card. Otherwise, search by problem or opportunity and proposed measure, including related topics and synonyms. Status, counts, evidence and decisions are stored only in the card. See the [registry maintenance instructions](registry-maintenance.md) for how to access and update the registry.
 
 ## Goals, expectations, and planning
 

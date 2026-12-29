@@ -38,6 +38,7 @@ Complete this task: <task description>.
     └── references/
         ├── maintenance.md
         ├── registry-maintenance.md
+        ├── cleanup-candidates.md
         ├── improvement-hypotheses.md
         └── hypotheses/H-NNN.md
 ```
@@ -46,14 +47,17 @@ Complete this task: <task description>.
 
 Read the [improvement and maintenance instructions](orchestrate-subagents/references/maintenance.md) only if the user or parent agent requests it after the assigned task is complete. They describe a retrospective, not automatic registry maintenance.
 
-The retrospective follows this order: **reflect on your own experience → record your own assessment → have participating child subagents apply the same instructions → filter and aggregate findings from the bottom up → report the result to the parent agent or user**. During the retrospective, participants must not open the registry or its instructions, or receive a summary of the accumulated hypotheses.
+Each participant reviews what happened and independently works backward from an exceptional outcome, even after success. Record both before asking participating children to do the same. Aggregate findings from the bottom up, keeping imagined alternatives separate from observations. During the retrospective, do not consult the registry, cleanup queue, their instructions or summaries.
 
 To record results, **only the root agent reads the [registry maintenance instructions](orchestrate-subagents/references/registry-maintenance.md), and only following a separate, explicit user request after the retrospective and aggregation across the entire tree are complete**. Only then does the root agent open the registry and carry out the requested operation. Do not delegate registry entries to a subtree. A separate request to edit documentation or structure for administrative purposes is not a request to record the task results in the registry.
 
-The registry has two parts:
+[Review eligibility](orchestrate-subagents/references/registry-maintenance.md#counting-and-decisions) is based on **O + C ≥ 3**: observational confirmations plus independent discoveries through ideal-outcome modeling. Each original case counts at most once per hypothesis. The total calls for review, not adoption, and does not establish practical benefit.
+
+The registry contains:
 
 - The [hypothesis index](orchestrate-subagents/references/improvement-hypotheses.md) helps you find topics and their synonyms. Each hypothesis H has one row linking to its hypothesis card.
 - In the [hypothesis directory](orchestrate-subagents/references/hypotheses/), each idea has its own `H-NNN.md` hypothesis card. Put the source number S directly next to the corresponding piece of evidence E. Record any necessary caveats about the origin or independence of the observation in the same place. There are no separate source cards.
+- The [cleanup queue](orchestrate-subagents/references/cleanup-candidates.md) holds open questions about existing passages. Nominations are not votes.
 
 Anonymize evidence only when recording it in the registry, not during the retrospective. Do not carry details of the original case into the registry. The presence of links does not authorize opening even the index ahead of time. The accumulation of entries does not authorize changing the skill.
 
