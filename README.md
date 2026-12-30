@@ -51,7 +51,7 @@ Each participant reviews what happened and independently works backward from an 
 
 To record results, **only the root agent reads the [registry maintenance instructions](orchestrate-subagents/references/registry-maintenance.md), and only following a separate, explicit user request after the retrospective and aggregation across the entire tree are complete**. Only then does the root agent open the registry and carry out the requested operation. Do not delegate registry entries to a subtree. A separate request to edit documentation or structure for administrative purposes is not a request to record the task results in the registry.
 
-[Review eligibility](orchestrate-subagents/references/registry-maintenance.md#counting-and-decisions) is based on **O + C ≥ 3**: observational confirmations plus independent discoveries through ideal-outcome modeling. Each original case counts at most once per hypothesis. The total calls for review, not adoption, and does not establish practical benefit.
+[Review eligibility](orchestrate-subagents/references/registry-maintenance.md#counting-and-decisions) uses one balance: supporting cases minus opposing cases. Each case contributes **+1, 0 or −1** per hypothesis. Additional nonzero scores require independent grounds from different tasks in different original sessions. A balance of **3 or more** calls for review, not automatic adoption. Neither the balance nor the amount of evidence establishes practical benefit.
 
 The registry contains:
 
