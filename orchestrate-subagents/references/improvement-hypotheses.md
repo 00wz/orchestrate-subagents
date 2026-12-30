@@ -21,6 +21,7 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-041](hypotheses/H-041.md) — general preparation advice broadens the core → remove generic research and skill setup advice while retaining risk-specific verification; scope, brevity, discovery, installation.
 - [H-045](hypotheses/H-045.md) — permission or technical access is mistaken for a personal prerequisite → verify completion or inapplicability before acting; authorization, human gate, external requirements.
 - [H-046](hypotheses/H-046.md) — a reduced trial removes the property at risk → preserve the critical dimension in the smallest useful example; scale, variation, contrast, prototype.
+- [H-052](hypotheses/H-052.md) — investigation expands without changing a decision → identify decisive evidence and a stopping condition; research scope, contrary evidence, retrieval cost.
 
 ## Delegation and handoff
 
@@ -40,6 +41,12 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-039](hypotheses/H-039.md) — multi-step contributors must read instructions they cannot use → require the skill by delegation capability and decision role; non-atomic, recursion, terminal executor, mandatory loading.
 - [H-043](hypotheses/H-043.md) — state persists after a previous operation ends → verify resource availability for the next holder; reservation, release, shared environment, handoff.
 - [H-050](hypotheses/H-050.md) — continuing assignments repeat setup → distinguish active unchanged instructions from missing or stale context; skill reload, reading frequency, resumption.
+- [H-054](hypotheses/H-054.md) — a management chain relays the same task → add a layer only for narrower cross-agent decisions; recursion, scope, hierarchy.
+- [H-057](hypotheses/H-057.md) — a verifier cannot start or return an assigned check → agree on a usable entry point and evidence route; access, execution, handoff.
+- [H-058](hypotheses/H-058.md) — ownership is decided after detailed production begins → allocate the outcome before the first substantial operation; context, setup, initial assignment.
+- [H-059](hypotheses/H-059.md) — a selected role must remain free of execution → explicitly reserve coordination duties and stop blocked branches; optional restriction, capacity.
+- [H-061](hypotheses/H-061.md) — a contributor takes on leadership mid-assignment → require reading before the first coordination decision; role change, timing, promotion.
+- [H-062](hypotheses/H-062.md) — overlap is mistaken for dependency → permit isolated preparation while gating consumption of unfinished inputs; parallelism, review preparation, resources.
 
 ## Integration and extensibility
 
@@ -49,6 +56,8 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-038](hypotheses/H-038.md) — checks consume incomplete parallel edits → coordinate publication or signal readiness of the affected inputs before integration; shared state, intermediate changes, handoff, stable window.
 - [H-042](hypotheses/H-042.md) — parties agree to different proposals → designate who confirms the superseding terms; contract revision, conflicting assumptions, crossed messages.
 - [H-044](hypotheses/H-044.md) — an extension requires synchronized edits to repeated definitions → assign one source of truth or check consistency; modularity, ownership, duplicated limits, compatibility.
+- [H-053](hypotheses/H-053.md) — unrelated parts must change together → isolate independently evolving responsibilities and preserve or migrate contracts; modularity, compatibility, handover.
+- [H-060](hypotheses/H-060.md) — a sequential transfer misses an early contract check → trigger it by dependency risk rather than scale; integration, handoff, edge cases.
 
 ## Acceptance and evidence
 
@@ -63,3 +72,6 @@ Each idea gets one line, regardless of the number of cases or its status. If you
 - [H-047](hypotheses/H-047.md) — a check may not exercise its trigger → verify the condition separately from the response; test setup, observation window, reset, timing.
 - [H-048](hypotheses/H-048.md) — independent checks share a blind spot → challenge the critical assumption with another method; verification diversity, correlated errors.
 - [H-049](hypotheses/H-049.md) — a check changes after failing → preserve the discrepancy and justify the new test before rerunning; tolerance, relaxation, acceptance criterion.
+- [H-051](hypotheses/H-051.md) — recurring checks require reconstruction → retain a proportionate replay method; reproducibility, regression, verification setup.
+- [H-055](hypotheses/H-055.md) — an apparent success can mask a missing property → name a plausible false success and a distinguishing observation; proxy, evidence, counterexample.
+- [H-056](hypotheses/H-056.md) — contributors need verification guidance without managerial instructions → consider a separately selectable verification skill; packaging, selection, coverage.
